@@ -1,0 +1,16 @@
+# 变更记录
+
+本项目所有重要变更都会记录在此文件中。
+
+格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
+
+## [未发布]
+
+### 新增
+- 初始仓库结构：README、.gitignore、LICENSE、CHANGELOG、贡献指南
+- 目录骨架：src/、docs/、tests/、examples/
+
+## [0.1.0] - 2026-12-11
+
+### 新增
+- 仓库初始化
